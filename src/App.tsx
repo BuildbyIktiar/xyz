@@ -10,7 +10,7 @@ export default function App() {
   useEffect(() => {
     const e = new Engine(pRef.current!, rRef.current!, setScene)
     engine.current = e
-    const a = new Audio('/music/love.mp3'); a.loop = true; a.volume = 0.6; audio.current = a
+    const a = new Audio(`${import.meta.env.BASE_URL}music/love-song.mp3`); a.loop = true; a.volume = 0.6; audio.current = a
     return () => { e.destroy(); a.pause() }
   }, [])
 
